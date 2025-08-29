@@ -12,7 +12,6 @@ footer #docs {
   display: flex;
   gap: 24px;
 }
-
-footer #docs:hover {
+#docs span {
   cursor: pointer;
 }
